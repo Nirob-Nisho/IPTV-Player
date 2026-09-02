@@ -19,4 +19,5 @@ Minimum Android Version: Android 5.0 (Lollipop) or higher.
 Supported Devices: Android Phones, Tablets, Android TVs, and TV Boxes.
 Enjoy your ultimate entertainment experience with IPTV-TAPAS ! If you encounter any bugs or issues, feel free to open an issue in the repository.
 Thanks
+
 ===Tapas Mondal===
