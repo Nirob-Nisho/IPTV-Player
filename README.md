@@ -1,4 +1,4 @@
-🚀 IPTV -TAPAS V1.0.18 - All-in-One IPTV Player
+🚀 IPTV -Nirob V1.0.18 - All-in-One IPTV Player
 Welcome to the official release of IPTV-TAPAS (V1.0.18)! This is a powerful, lightweight, and versatile all-in-one IPTV player designed to give you a seamless streaming experience across both your mobile devices and Android TVs.
 ✨ Key Features
 🌐 All-in-One Streaming Support: Stream effortlessly using multiple protocols and sources in a single app:
@@ -20,4 +20,4 @@ Supported Devices: Android Phones, Tablets, Android TVs, and TV Boxes.
 Enjoy your ultimate entertainment experience with IPTV-TAPAS ! If you encounter any bugs or issues, feel free to open an issue in the repository.
 Thanks
 
-===Tapas Mondal===
+===Nirob Nisho ===
